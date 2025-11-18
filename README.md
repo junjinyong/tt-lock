@@ -27,7 +27,7 @@ A device locking system for TT hardware that prevents concurrent access to devic
 
 ```bash
 cd tt-lock
-pip install -e .
+pip install .
 ```
 
 This installs:
