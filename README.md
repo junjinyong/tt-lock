@@ -72,7 +72,7 @@ python -m tt_lock python your_script.py [args...]
 
 **Example:**
 ```bash
-TT_VISIBLE_DEVICES=0,1 python -m tt-lock python train.py --epochs 100
+TT_VISIBLE_DEVICES=0,1 python -m tt_lock python train.py --epochs 100
 ```
 
 ### C++
