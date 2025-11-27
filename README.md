@@ -67,7 +67,7 @@ Wrap your Python program with lock management:
 export TT_VISIBLE_DEVICES=0,2
 
 # Run your program through tt-lock
-python -m tt-lock python your_script.py [args...]
+python -m tt_lock python your_script.py [args...]
 ```
 
 **Example:**
